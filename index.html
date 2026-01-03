@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semangat Skripsinya!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header dengan Ucapan Hangat -->
+        <header class="header">
+            <h1 class="main-title">Semangat Skripsinya!</h1>
+            <p class="warm-message">Untuk kamu siapapun itu yang lagi skripsian semoga hari ini ringan dan produktif.</p>
+        </header>
+
+        <!-- Section: Cara Atur Waktu Skripsi -->
+        <section class="section time-management">
+            <h2 class="section-title">Cara Atur Waktu Skripsi</h2>
+            <div class="time-tips">
+                <div class="tip-card">
+                    <h3>Buat Jadwal Harian</h3>
+                    <p>Tentukan waktu khusus untuk skripsi setiap hari, misalnya 2-3 jam di pagi hari saat pikiran masih fresh.</p>
+                </div>
+                <div class="tip-card">
+                    <h3>Prioritaskan Tugas</h3>
+                    <p>Urutkan tugas dari yang paling penting dan mendesak. Selesaikan satu per satu dengan fokus.</p>
+                </div>
+                <div class="tip-card">
+                    <h3>Break Time</h3>
+                    <p>Jangan lupa istirahat! Setiap 25-30 menit kerja, ambil break 5 menit untuk refresh pikiran.</p>
+                </div>
+                <div class="tip-card">
+                    <h3>Deadline Realistis</h3>
+                    <p>Buat deadline yang realistis dan bisa dicapai. Jangan terlalu ambisius, tapi juga jangan terlalu santai.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Pomodoro Timer -->
+        <section class="section pomodoro-section">
+            <h2 class="section-title">Pomodoro Timer</h2>
+            <div class="pomodoro-container">
+                <div class="timer-display">
+                    <div class="timer-circle">
+                        <span id="timer-minutes">25</span>
+                        <span class="timer-separator">:</span>
+                        <span id="timer-seconds">00</span>
+                    </div>
+                    <p class="timer-status" id="timer-status">Siap untuk fokus?</p>
+                </div>
+                <div class="timer-controls">
+                    <button class="btn btn-primary" id="start-btn">Mulai</button>
+                    <button class="btn btn-secondary" id="pause-btn">Pause</button>
+                    <button class="btn btn-secondary" id="reset-btn">Reset</button>
+                </div>
+                <div class="timer-settings">
+                    <label>
+                        <span>Waktu Fokus (menit):</span>
+                        <input type="number" id="focus-time" value="25" min="5" max="60">
+                    </label>
+                    <label>
+                        <span>Waktu Istirahat (menit):</span>
+                        <input type="number" id="break-time" value="5" min="1" max="30">
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Checklist Revisi -->
+        <section class="section checklist-section">
+            <h2 class="section-title">Checklist Revisi</h2>
+            <div class="checklist-container">
+                <div class="add-item">
+                    <input type="text" id="new-item" placeholder="Tambah item revisi...">
+                    <button class="btn btn-primary" id="add-btn">Tambah</button>
+                </div>
+                <ul class="checklist" id="checklist">
+                    <!-- Items will be added dynamically -->
+                </ul>
+                <button class="btn btn-clear" id="clear-btn">Hapus Semua</button>
+            </div>
+        </section>
+
+        <!-- Section: Cara Hindari Distraksi -->
+        <section class="section distractions-section">
+            <h2 class="section-title">Cara Hindari Distraksi</h2>
+            <div class="distraction-tips">
+                <div class="tip-item">
+                    <h3>Matikan Notifikasi</h3>
+                    <p>Nonaktifkan notifikasi HP dan media sosial saat waktu fokus. Letakkan HP di tempat yang tidak mudah dijangkau.</p>
+                </div>
+                <div class="tip-item">
+                    <h3>Musik Fokus</h3>
+                    <p>Putar musik instrumental atau white noise untuk membantu konsentrasi. Hindari lagu dengan lirik yang bisa mengganggu.</p>
+                </div>
+                <div class="tip-item">
+                    <h3>Lingkungan Nyaman</h3>
+                    <p>Bersihkan meja kerja, siapkan air minum, dan pastikan pencahayaan cukup. Lingkungan rapi membantu pikiran fokus.</p>
+                </div>
+                <div class="tip-item">
+                    <h3>Time Blocking</h3>
+                    <p>Gunakan teknik time blocking. Tentukan waktu khusus untuk skripsi dan jangan lakukan hal lain di waktu tersebut.</p>
+                </div>
+                <div class="tip-item">
+                    <h3>Single Tasking</h3>
+                    <p>Fokus pada satu tugas dalam satu waktu. Jangan multitasking karena akan mengurangi kualitas dan efisiensi kerja.</p>
+                </div>
+                <div class="tip-item">
+                    <h3>Komitmen Diri</h3>
+                    <p>Ingatkan diri sendiri tentang tujuan akhir. Visualisasikan rasa bangga saat skripsi selesai dan lulus tepat waktu.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Quotes Hangat -->
+        <section class="section quotes-section">
+            <h2 class="section-title">Quotes Hangat</h2>
+            <div class="quotes-container">
+                <div class="quote-card" id="quote-card">
+                    <p class="quote-text" id="quote-text">Loading quote...</p>
+                </div>
+                <button class="btn btn-primary" id="new-quote-btn">Quote Baru</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

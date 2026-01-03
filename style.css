@@ -1,0 +1,459 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #FFB6C1;
+    --light-pink: #FFE4E1;
+    --purple: #DDA0DD;
+    --light-purple: #E6E6FA;
+    --white: #FFFFFF;
+    --dark-pink: #FF91A4;
+    --dark-purple: #BA55D3;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, var(--light-pink) 0%, var(--light-purple) 50%, var(--white) 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, var(--pink) 0%, var(--purple) 100%);
+    border-radius: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(221, 160, 221, 0.3);
+}
+
+.main-title {
+    font-size: 3rem;
+    color: var(--white);
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    font-weight: 700;
+}
+
+.warm-message {
+    font-size: 1.3rem;
+    color: var(--white);
+    font-style: italic;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Sections */
+.section {
+    background: var(--white);
+    border-radius: 25px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 20px rgba(221, 160, 221, 0.2);
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--dark-purple);
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 600;
+    border-bottom: 3px solid var(--pink);
+    padding-bottom: 10px;
+}
+
+/* Time Management Tips */
+.time-tips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.tip-card {
+    background: linear-gradient(135deg, var(--light-pink) 0%, var(--light-purple) 100%);
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid var(--pink);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(221, 160, 221, 0.4);
+}
+
+.tip-card h3 {
+    color: var(--dark-purple);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.tip-card p {
+    color: #555;
+    font-size: 1rem;
+}
+
+/* Pomodoro Timer */
+.pomodoro-container {
+    text-align: center;
+}
+
+.timer-display {
+    margin-bottom: 30px;
+}
+
+.timer-circle {
+    display: inline-block;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--pink) 0%, var(--purple) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    color: var(--white);
+    font-weight: bold;
+    margin: 0 auto 20px;
+    box-shadow: 0 10px 30px rgba(221, 160, 221, 0.4);
+    border: 5px solid var(--white);
+}
+
+.timer-separator {
+    margin: 0 5px;
+}
+
+.timer-status {
+    font-size: 1.2rem;
+    color: var(--dark-purple);
+    font-weight: 500;
+}
+
+.timer-controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.timer-settings {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.timer-settings label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--dark-purple);
+    font-weight: 500;
+}
+
+.timer-settings input {
+    padding: 10px;
+    border: 2px solid var(--pink);
+    border-radius: 10px;
+    font-size: 1rem;
+    width: 120px;
+    text-align: center;
+}
+
+.timer-settings input:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 10px rgba(221, 160, 221, 0.3);
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--pink) 0%, var(--purple) 100%);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(221, 160, 221, 0.4);
+}
+
+.btn-secondary {
+    background: var(--light-purple);
+    color: var(--dark-purple);
+    border: 2px solid var(--purple);
+}
+
+.btn-secondary:hover {
+    background: var(--purple);
+    color: var(--white);
+}
+
+.btn-clear {
+    background: var(--light-pink);
+    color: var(--dark-pink);
+    border: 2px solid var(--pink);
+    margin-top: 15px;
+}
+
+.btn-clear:hover {
+    background: var(--pink);
+    color: var(--white);
+}
+
+/* Checklist */
+.checklist-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.add-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.add-item input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid var(--pink);
+    border-radius: 15px;
+    font-size: 1rem;
+}
+
+.add-item input:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 10px rgba(221, 160, 221, 0.3);
+}
+
+.checklist {
+    list-style: none;
+}
+
+.checklist-item {
+    background: var(--light-pink);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid var(--pink);
+    transition: all 0.3s ease;
+}
+
+.checklist-item:hover {
+    background: var(--light-purple);
+    transform: translateX(5px);
+}
+
+.checklist-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: var(--purple);
+}
+
+.checklist-item label {
+    flex: 1;
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.checklist-item.completed label {
+    text-decoration: line-through;
+    color: #999;
+    opacity: 0.7;
+}
+
+.checklist-item .delete-btn {
+    background: var(--pink);
+    color: var(--white);
+    border: none;
+    padding: 5px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.checklist-item .delete-btn:hover {
+    background: var(--dark-pink);
+}
+
+/* Distractions Section */
+.distraction-tips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.tip-item {
+    background: linear-gradient(135deg, var(--light-pink) 0%, var(--light-purple) 100%);
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid var(--pink);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tip-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(221, 160, 221, 0.4);
+}
+
+
+.tip-item h3 {
+    color: var(--dark-purple);
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.tip-item p {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Quotes Section */
+.quotes-container {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.quote-card {
+    background: linear-gradient(135deg, var(--light-pink) 0%, var(--light-purple) 100%);
+    padding: 40px;
+    border-radius: 25px;
+    border: 3px solid var(--pink);
+    margin-bottom: 25px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 20px rgba(221, 160, 221, 0.3);
+}
+
+.quote-text {
+    font-size: 1.4rem;
+    color: var(--dark-purple);
+    font-style: italic;
+    line-height: 1.8;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2rem;
+    }
+
+    .warm-message {
+        font-size: 1.1rem;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .timer-circle {
+        width: 200px;
+        height: 200px;
+        font-size: 2.5rem;
+    }
+
+    .timer-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .timer-settings {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .add-item {
+        flex-direction: column;
+    }
+
+    .quote-text {
+        font-size: 1.2rem;
+    }
+
+    .time-tips,
+    .distraction-tips {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .header {
+        padding: 25px 15px;
+        border-radius: 20px;
+    }
+
+    .main-title {
+        font-size: 1.5rem;
+    }
+
+    .warm-message {
+        font-size: 1rem;
+    }
+
+    .section {
+        padding: 15px;
+        border-radius: 20px;
+    }
+
+    .timer-circle {
+        width: 180px;
+        height: 180px;
+        font-size: 2rem;
+    }
+
+    .quote-card {
+        padding: 25px;
+    }
+
+    .quote-text {
+        font-size: 1.1rem;
+    }
+}
+
